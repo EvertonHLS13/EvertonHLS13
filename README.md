@@ -103,7 +103,10 @@ Meu objetivo é desenvolver soluções robustas, escaláveis e seguras, aplicand
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=EvertonHLS13&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" height="180" alt="Estatísticas GitHub"/>
+<img src="https://github-readme-stats.vercel.app/api?username=EvertonHLS13&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="Estatísticas GitHub"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EvertonHLS13&layout=compact&theme=tokyonight&langs_count=8&hide_border=true" width="48%" alt="Principais linguagens"/>
+
+</div>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EvertonHLS13&layout=compact&theme=tokyonight&langs_count=8" height="180" alt="Principais linguagens"/>
 
