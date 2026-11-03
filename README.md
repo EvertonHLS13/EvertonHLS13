@@ -33,7 +33,7 @@ Meu objetivo é desenvolver soluções robustas, escaláveis e seguras, aplicand
 <img align="left" alt="Node.js" title="Node.js" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
 <img align="left" alt="Angular" title="Angular" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/angular/default.svg" />
 <img align="left" alt="React Native" title="React Native" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original-wordmark.svg" />
-<img align="left" alt="Express" title="Express" width="30px" style="padding-right: 10px;" src="[https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/express/default.svg](https://icon.icepanel.io/Technology/png-shadow-512/Express.png)" />
+<img align="left" alt="Express" title="Express" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" />
 <img align="left" alt="Quarkus" title="Quarkus" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/quarkus/quarkus-original.svg" />
 
 <br/><br/>
