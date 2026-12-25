@@ -1,9 +1,5 @@
 # Everton Holanda
 
-### Desenvolvedor Backend Java
-
-# Everton Holanda
-
 **Desenvolvedor Backend | Java & Spring**
 
 Formado em Análise e Desenvolvimento de Sistemas, com mais de 8 anos de experiência em TI, atuando em Suporte Técnico e Infraestrutura.
