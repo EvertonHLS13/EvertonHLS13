@@ -2,11 +2,15 @@
 
 ### Desenvolvedor Backend Java
 
+# Everton Holanda
+
+**Desenvolvedor Backend | Java & Spring**
+
 Formado em Análise e Desenvolvimento de Sistemas, com mais de 8 anos de experiência em TI, atuando em Suporte Técnico e Infraestrutura.
 
-Atualmente, direciono minha carreira para o Desenvolvimento Backend, com foco em Java 17/21, Spring Boot, Spring Security, Hibernate/JPA e APIs REST.
+Atualmente, direciono minha carreira para o Desenvolvimento Backend, com foco em Java 17/21, Spring Boot, Spring Security com JWT, Spring Cloud Config, Eureka, Spring Cloud Gateway, Hibernate/JPA e APIs REST.
 
-Também possuo experiência com Kotlin, Go e Node.js, além de manutenções e evoluções Full Stack utilizando Angular e React. Trabalho ainda com tecnologias voltadas a microsserviços, mensageria, bancos de dados, containers, testes automatizados, CI/CD e observabilidade.
+Também possuo experiência com Kotlin, Go e Node.js, além de manutenções e evoluções Full Stack com Angular e React.
 
 Meu objetivo é desenvolver e manter soluções robustas, escaláveis e seguras, aplicando boas práticas de programação e arquitetura de software.
 
